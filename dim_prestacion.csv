@@ -1,0 +1,5 @@
+prestacion_id,tipo_prestacion
+1,Consulta
+2,Estudio
+3,Internación
+4,Urgencia
